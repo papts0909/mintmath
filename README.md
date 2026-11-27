@@ -2,7 +2,7 @@
 
 MintMath là app để viết bài giải toán theo từng dòng, gõ bằng bàn phím là chính. Mỗi dòng là một dòng toán (dùng MathLive) hoặc một dòng chữ tiếng Việt. Viết xong thì xuất ra `.tex`, PDF hoặc PNG, và nếu muốn thì lưu lên tài khoản Backblaze B2 của mình để mở lại ở máy khác.
 
-Bản web: https://monglinhnguyendat.id.vn/mintmath/
+Bản web: https://marc.io.vn/mintmath/
 
 Repo gồm hai phần:
 
