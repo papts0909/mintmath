@@ -18,7 +18,7 @@ on:
       origins:
         description: "Địa chỉ web của MintMath (cách nhau bằng dấu cách)"
         required: true
-        default: "https://marc.io.vn https://monglinhnguyendat.id.vn https://papts0909.github.io"
+        default: "https://mintmath.marc.io.vn https://monglinhnguyendat.id.vn https://papts0909.github.io"
         type: string
 
 permissions:

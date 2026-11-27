@@ -2,7 +2,7 @@
 
 MintMath là app để viết bài giải toán theo từng dòng, gõ bằng bàn phím là chính. Mỗi dòng là một dòng toán (dùng MathLive) hoặc một dòng chữ tiếng Việt. Viết xong thì xuất ra `.tex`, PDF hoặc PNG, và nếu muốn thì lưu lên tài khoản Backblaze B2 của mình để mở lại ở máy khác.
 
-Bản web: https://marc.io.vn/mintmath/
+Bản web: https://mintmath.marc.io.vn/
 
 Repo gồm hai phần:
 
@@ -168,7 +168,7 @@ Backend và bản build đọc các biến sau. Mẫu có trong [.env.example](.
 | --- | --- | --- |
 | `VITE_API_BASE` | frontend | URL backend nếu đặt ở domain khác |
 | `VITE_EXPORT_SERVER` | frontend | `off` để không gọi backend, mọi thứ xuất trên máy |
-| `VITE_BASE` | frontend (lúc build) | Đường dẫn con, ví dụ `/mintmath/` trên GitHub Pages |
+| `VITE_BASE` | frontend (lúc build) | Đường dẫn con, ví dụ `/mintmath/`; trên GitHub Pages workflow tự lấy từ cấu hình Pages (`/` khi có custom domain) |
 | `MATHPAD_CORS_ORIGINS` | backend | Các domain được gọi API, cách nhau bằng dấu phẩy |
 | `MATHPAD_RATE_LIMIT` | backend | Số lần xuất mỗi phút cho mỗi IP (mặc định 20) |
 | `MATHPAD_MAX_CONCURRENT` | backend | Số lần biên dịch chạy cùng lúc (mặc định 2) |
